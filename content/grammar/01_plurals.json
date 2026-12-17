@@ -1,0 +1,65 @@
+{
+  "title": "Шумораи ҷамъи исмҳо",
+  "emoji": "📖",
+  "body": "Қоидаи асосӣ: ба охири исм <b>-s</b> илова мекунем: book → books.\n\nДигар қоидаҳо:\n• -s, -x, -ch, -sh, -z → <b>-es</b>: box → boxes, watch → watches\n• ҳамсадо + y → <b>-ies</b>: city → cities\n• ғайриоддӣ: man → men, woman → women, child → children, foot → feet, tooth → teeth, person → people",
+  "tricks": [
+    "Шумораҳои ғайриоддиро дар гурӯҳ ёд гиред: man/men, woman/women — ҳарфи «a» ба «e» иваз мешавад.",
+    "<b>People</b> аллакай ҷамъ аст — «peoples» нагӯед (дар маънои «мардум»)."
+  ],
+  "examples": [
+    {
+      "en": "one box → two boxes",
+      "tg": "як қуттӣ → ду қуттӣ"
+    },
+    {
+      "en": "one child → three children",
+      "tg": "як кӯдак → се кӯдак"
+    },
+    {
+      "en": "one city → many cities",
+      "tg": "як шаҳр → бисёр шаҳр"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Plural of «box»:",
+      "options": [
+        "boxs",
+        "boxes",
+        "boxies"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "Plural of «child»:",
+      "options": [
+        "childs",
+        "childes",
+        "children"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "q": "Plural of «city»:",
+      "options": [
+        "cities",
+        "citys",
+        "cityes"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "Plural of «person»:",
+      "options": [
+        "persons",
+        "people",
+        "peoples"
+      ],
+      "answer": 1,
+      "explain": ""
+    }
+  ]
+}

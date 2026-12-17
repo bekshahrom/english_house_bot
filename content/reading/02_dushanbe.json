@@ -1,0 +1,56 @@
+{
+  "title": "A weekend in Dushanbe (A2)",
+  "emoji": "📰",
+  "body": "<b>A weekend in Dushanbe</b>\n\nDushanbe is the capital of Tajikistan. It is a green city with many parks and fountains. On weekends, people like to walk in Rudaki Park. The mountains are not far from the city, so many families go there for a picnic.",
+  "examples_title": "📝 <b>Калимаҳои нав:</b>",
+  "examples": [
+    {
+      "en": "capital",
+      "tg": "пойтахт"
+    },
+    {
+      "en": "fountain",
+      "tg": "фаввора"
+    },
+    {
+      "en": "weekend",
+      "tg": "рӯзҳои истироҳат"
+    },
+    {
+      "en": "picnic",
+      "tg": "сайругашт бо хӯрок"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Dushanbe?",
+      "options": [
+        "A village",
+        "The capital of Tajikistan",
+        "A mountain"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "Where do people walk on weekends?",
+      "options": [
+        "In Rudaki Park",
+        "In the mountains",
+        "At the airport"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "Why do families go to the mountains?",
+      "options": [
+        "To work",
+        "To have a picnic",
+        "To study"
+      ],
+      "answer": 1,
+      "explain": ""
+    }
+  ]
+}

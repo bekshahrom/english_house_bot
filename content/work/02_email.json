@@ -1,0 +1,58 @@
+{
+  "title": "📧 Мактуби корӣ",
+  "emoji": "📧",
+  "body": "Сохтори мактуб: <b>Subject → Салом → Мақсад → Тафсилот → Хотима</b>.",
+  "tricks": [
+    "Ҷумлаҳои кӯтоҳ нависед: як фикр — як ҷумла.",
+    "Барои хоҳиш <b>Could you please…?</b> — боадабонатар аз <b>Send me…</b>.",
+    "Пеш аз фиристодан имлоро санҷед."
+  ],
+  "examples": [
+    {
+      "en": "Dear Mr. Smith,",
+      "tg": "Ҷаноби Смит-и ҳурматӣ,"
+    },
+    {
+      "en": "I am writing to ask about…",
+      "tg": "Ман менависам, то дар бораи… бипурсам"
+    },
+    {
+      "en": "Please find the document attached.",
+      "tg": "Ҳуҷҷат замима шудааст."
+    },
+    {
+      "en": "Could you please send me…?",
+      "tg": "Лутфан ба ман … фиристед?"
+    },
+    {
+      "en": "I look forward to hearing from you.",
+      "tg": "Мунтазири ҷавоби шумо ҳастам."
+    },
+    {
+      "en": "Best regards,",
+      "tg": "Бо эҳтиром,"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How to end a formal email?",
+      "options": [
+        "Best regards,",
+        "See ya!",
+        "Bye bye"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "Politely ask for a file:",
+      "options": [
+        "Send me the file now.",
+        "Could you please send me the file?",
+        "You send file."
+      ],
+      "answer": 1,
+      "explain": ""
+    }
+  ]
+}

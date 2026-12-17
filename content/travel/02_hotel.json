@@ -1,0 +1,64 @@
+{
+  "title": "🏨 Дар меҳмонхона",
+  "emoji": "🏨",
+  "body": "Ҷумлаҳои муфид барои меҳмонхона:",
+  "tricks": [
+    "<b>Check-in</b> — воридшавӣ, <b>check-out</b> — баромадан аз ҳуҷра.",
+    "Барои шикоят: <b>There is a problem with…</b> — боадабона ва равшан."
+  ],
+  "examples": [
+    {
+      "en": "I have a reservation under the name Karimov.",
+      "tg": "Ман ба номи Каримов брон дорам."
+    },
+    {
+      "en": "Is breakfast included?",
+      "tg": "Оё наҳорӣ дохил аст?"
+    },
+    {
+      "en": "What time is check-out?",
+      "tg": "Вақти баромадан аз ҳуҷра кай аст?"
+    },
+    {
+      "en": "The air conditioner doesn't work.",
+      "tg": "Кондитсионер кор намекунад."
+    },
+    {
+      "en": "Can I have the bill, please?",
+      "tg": "Ҳисобро лутфан диҳед."
+    }
+  ],
+  "audio_text": "I have a reservation under the name Karimov. Is breakfast included? What time is check-out?",
+  "quiz": [
+    {
+      "q": "«Check-out» means:",
+      "options": [
+        "Leaving the hotel",
+        "Arriving",
+        "Booking online"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "Ask if breakfast is included:",
+      "options": [
+        "Is breakfast included?",
+        "Breakfast is?",
+        "You have breakfast?"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "«I have a reservation» means:",
+      "options": [
+        "I booked a room",
+        "I want to cancel",
+        "I am lost"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
+  ]
+}

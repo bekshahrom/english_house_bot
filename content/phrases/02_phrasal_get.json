@@ -1,0 +1,57 @@
+{
+  "title": "Phrasal verbs бо GET",
+  "emoji": "💬",
+  "body": "Phrasal verb = феъл + пешоянд (up, off, on...). Маънояш аксар аз маънои ҷузъҳо фарқ мекунад.",
+  "tricks": [
+    "<b>up</b> — боло / тамом, <b>off</b> — дур / фуромадан, <b>on</b> — савор шудан / давом.",
+    "Дар ҷумла онҳоро якҷоя ёд гиред, на алоҳида."
+  ],
+  "examples": [
+    {
+      "en": "get up",
+      "tg": "бархостан"
+    },
+    {
+      "en": "get on (the bus)",
+      "tg": "савор шудан"
+    },
+    {
+      "en": "get off (the bus)",
+      "tg": "фуромадан"
+    },
+    {
+      "en": "get back",
+      "tg": "баргаштан"
+    },
+    {
+      "en": "get along with",
+      "tg": "бо касе мувофиқ омадан"
+    },
+    {
+      "en": "get over",
+      "tg": "аз бемории/ғам шифо ёфтан"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "I ___ at 7 every morning.",
+      "options": [
+        "get up",
+        "get off",
+        "get on"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "I get ___ the bus at the next stop.",
+      "options": [
+        "off",
+        "on",
+        "up"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
+  ]
+}

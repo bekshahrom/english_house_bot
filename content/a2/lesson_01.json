@@ -1,0 +1,71 @@
+{
+  "title": "1. Present Simple — кори ҳаррӯза",
+  "emoji": "🔄",
+  "body": "<b>Present Simple</b> барои корҳои ҳаррӯза ва ҳақиқатҳо истифода мешавад.\n\n• I / you / we / they + феъл: <b>I work</b>\n• he / she / it + феъл<b>+s</b>: <b>He works</b>\n\nСавол: <b>Do / Does</b> + ҷонишин + феъл?\nИнкор: <b>don't / doesn't</b> + феъл",
+  "tricks": [
+    "Ҳамин ки <b>does</b> омад, «s» аз феъл меравад: He works → <b>Does</b> he <b>work</b>?",
+    "Феълҳои бо -s, -sh, -ch, -x: <b>+es</b> (watch → watches). Феълҳои бо -y: y → <b>ies</b> (study → studies).",
+    "Калимаҳои нишона: always, usually, often, sometimes, never, every day."
+  ],
+  "examples": [
+    {
+      "en": "I work in an office.",
+      "tg": "Ман дар идора кор мекунам."
+    },
+    {
+      "en": "He works in a bank.",
+      "tg": "Вай дар бонк кор мекунад."
+    },
+    {
+      "en": "Does she like tea?",
+      "tg": "Оё вай чойро дӯст медорад?"
+    },
+    {
+      "en": "They don't watch TV in the morning.",
+      "tg": "Онҳо субҳ телевизор тамошо намекунанд."
+    }
+  ],
+  "audio_text": "I work in an office. He works in a bank. Does she like tea?",
+  "quiz": [
+    {
+      "q": "My sister ___ in a bank.",
+      "options": [
+        "work",
+        "works",
+        "is work"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "___ he like tea?",
+      "options": [
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "They ___ TV in the morning.",
+      "options": [
+        "doesn't watch",
+        "don't watch",
+        "not watch"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "He ___ English every day.",
+      "options": [
+        "study",
+        "studys",
+        "studies"
+      ],
+      "answer": 2,
+      "explain": "Y → ies: study → studies."
+    }
+  ]
+}

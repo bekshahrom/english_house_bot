@@ -1,0 +1,67 @@
+{
+  "title": "Сафар",
+  "emoji": "✈️",
+  "level": "A2",
+  "words": [
+    {
+      "en": "ticket",
+      "tg": "билет",
+      "example": "I need a ticket to Moscow.",
+      "example_tg": "Ба ман билет ба Маскав лозим аст."
+    },
+    {
+      "en": "airport",
+      "tg": "фурудгоҳ",
+      "example": "Where is the airport?",
+      "example_tg": "Фурудгоҳ дар куҷост?"
+    },
+    {
+      "en": "passport",
+      "tg": "шиноснома",
+      "example": "Please show your passport.",
+      "example_tg": "Лутфан шиносномаатонро нишон диҳед."
+    },
+    {
+      "en": "hotel",
+      "tg": "меҳмонхона",
+      "example": "The hotel is near the center.",
+      "example_tg": "Меҳмонхона назди марказ аст."
+    },
+    {
+      "en": "luggage",
+      "tg": "бағоҷ",
+      "example": "My luggage is heavy.",
+      "example_tg": "Бағоҷи ман вазнин аст."
+    },
+    {
+      "en": "map",
+      "tg": "харита",
+      "example": "Do you have a map of the city?",
+      "example_tg": "Оё харитаи шаҳр доред?"
+    },
+    {
+      "en": "train",
+      "tg": "қатора",
+      "example": "The train leaves at six.",
+      "example_tg": "Қатора соати шаш ҳаракат мекунад."
+    },
+    {
+      "en": "bus",
+      "tg": "автобус",
+      "example": "I go to work by bus.",
+      "example_tg": "Ман бо автобус ба кор меравам."
+    },
+    {
+      "en": "city",
+      "tg": "шаҳр",
+      "example": "It is a big city.",
+      "example_tg": "Ин шаҳри калон аст."
+    },
+    {
+      "en": "reservation",
+      "tg": "брон, фармоиши пешакӣ",
+      "example": "I have a reservation for two.",
+      "example_tg": "Ман барои ду нафар брон дорам."
+    }
+  ]
+}

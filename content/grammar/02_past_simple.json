@@ -1,0 +1,60 @@
+{
+  "title": "Past Simple — вақти гузашта",
+  "emoji": "⏪",
+  "body": "Феълҳои муқаррарӣ: <b>+ed</b> (work → worked).\nФеълҳои ғайримуқаррарӣ — шаклҳои махсус: go → <b>went</b>, see → <b>saw</b>, have → <b>had</b>, do → <b>did</b>, eat → <b>ate</b>, come → <b>came</b>.\n\nСавол: <b>Did</b> + ҷонишин + феъли аввал?\nИнкор: <b>didn't</b> + феъли аввал.",
+  "tricks": [
+    "Дар савол ва инкор <b>did</b> замонро мегирад — феълро ба шакли аввал баргардонед: <b>Did you go?</b> (на «Did you went»).",
+    "Калимаҳои нишона: yesterday, last week, in 2010, ago."
+  ],
+  "examples": [
+    {
+      "en": "I worked yesterday.",
+      "tg": "Ман дирӯз кор кардам."
+    },
+    {
+      "en": "She went to Khujand.",
+      "tg": "Вай ба Хуҷанд рафт."
+    },
+    {
+      "en": "Did you see him?",
+      "tg": "Оё шумо ӯро дидед?"
+    },
+    {
+      "en": "We didn't eat meat.",
+      "tg": "Мо гӯшт нахӯрдем."
+    }
+  ],
+  "audio_text": "I worked yesterday. She went to Khujand. Did you see him?",
+  "quiz": [
+    {
+      "q": "Yesterday I ___ to the market.",
+      "options": [
+        "go",
+        "went",
+        "goed"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "___ you see the film?",
+      "options": [
+        "Do",
+        "Did",
+        "Does"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "She didn't ___ the answer.",
+      "options": [
+        "knew",
+        "know",
+        "knows"
+      ],
+      "answer": 1,
+      "explain": "Баъд аз didn't феъл дар шакли аввал меояд."
+    }
+  ]
+}

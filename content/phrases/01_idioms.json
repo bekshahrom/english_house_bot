@@ -1,0 +1,71 @@
+{
+  "title": "Идиомаҳои маъмул",
+  "emoji": "💬",
+  "body": "Идиома — ибораест, ки маънояш аз маънои калимаҳо фарқ мекунад.",
+  "tricks": [
+    "Идиомаро ҳарф ба ҳарф тарҷума накунед — маънои он дигар аст!",
+    "Ҳар рӯз яктояшро дар ҷумлаи худ истифода баред."
+  ],
+  "examples": [
+    {
+      "en": "Break the ice",
+      "tg": "яхи сӯҳбатро шикастан (сӯҳбатро оғоз кардан)"
+    },
+    {
+      "en": "A piece of cake",
+      "tg": "кори хеле осон"
+    },
+    {
+      "en": "Under the weather",
+      "tg": "худро бад ҳис кардан"
+    },
+    {
+      "en": "Once in a blue moon",
+      "tg": "хеле кам"
+    },
+    {
+      "en": "Hit the books",
+      "tg": "сахт дарс хондан"
+    },
+    {
+      "en": "Better late than never",
+      "tg": "дертар беҳтар аз ҳеҷ гоҳ"
+    }
+  ],
+  "audio_words": [
+    "a piece of cake",
+    "under the weather"
+  ],
+  "quiz": [
+    {
+      "q": "«The exam was a piece of cake.» means:",
+      "options": [
+        "The exam was very easy",
+        "The exam was sweet",
+        "The exam was long"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "«I'm feeling under the weather.» means:",
+      "options": [
+        "I'm outside",
+        "I'm not feeling well",
+        "I like rain"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "«We meet once in a blue moon.» means we meet:",
+      "options": [
+        "often",
+        "very rarely",
+        "every day"
+      ],
+      "answer": 1,
+      "explain": ""
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Саволҳо бо Wh-",
+  "emoji": "❔",
+  "body": "• <b>What</b> — чӣ\n• <b>Where</b> — куҷо\n• <b>When</b> — кай\n• <b>Why</b> — чаро\n• <b>Who</b> — кӣ\n• <b>How</b> — чӣ тавр\n• <b>Which</b> — кадом\n\nТартиб: <b>Wh-калима → do/does/did → ҷонишин → феъл</b>",
+  "tricks": [
+    "Формула: <b>Wh + ёридиҳанда + subject + феъл</b>. Where <b>do you</b> live?",
+    "Барои <b>who</b> ҳамчун subject ёридиҳанда лозим нест: Who lives here?"
+  ],
+  "examples": [
+    {
+      "en": "Where do you live?",
+      "tg": "Шумо дар куҷо зиндагӣ мекунед?"
+    },
+    {
+      "en": "When is your birthday?",
+      "tg": "Рӯзи таваллуди шумо кай аст?"
+    },
+    {
+      "en": "Why are you late?",
+      "tg": "Чаро шумо дер кардед?"
+    },
+    {
+      "en": "How does she go to work?",
+      "tg": "Вай чӣ тавр ба кор меравад?"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "___ do you live? — In Khujand.",
+      "options": [
+        "Where",
+        "When",
+        "Who"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "___ is your birthday? — In May.",
+      "options": [
+        "Where",
+        "When",
+        "Why"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "___ is that man? — My uncle.",
+      "options": [
+        "What",
+        "Who",
+        "Where"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "Where ___ she work?",
+      "options": [
+        "do",
+        "does",
+        "is"
+      ],
+      "answer": 1,
+      "explain": ""
+    }
+  ]
+}

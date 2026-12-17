@@ -1,0 +1,39 @@
+{
+  "title": "The weather today",
+  "emoji": "👂",
+  "hide_text": true,
+  "body": "Today is Monday. In the morning it is sunny and warm, about twenty degrees. In the afternoon it is cloudy and windy. In the evening it rains, so take an umbrella if you go out.",
+  "audio_text": "Today is Monday. In the morning it is sunny and warm, about twenty degrees. In the afternoon it is cloudy and windy. In the evening it rains, so take an umbrella if you go out.",
+  "quiz": [
+    {
+      "q": "What is the weather in the morning?",
+      "options": [
+        "Rainy",
+        "Sunny and warm",
+        "Snowy"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "When does it rain?",
+      "options": [
+        "In the morning",
+        "In the afternoon",
+        "In the evening"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "q": "What should you take in the evening?",
+      "options": [
+        "An umbrella",
+        "A hat",
+        "Sunglasses"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
+  ]
+}

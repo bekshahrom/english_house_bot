@@ -1,0 +1,67 @@
+{
+  "title": "Хӯрок",
+  "emoji": "🍎",
+  "level": "A1",
+  "words": [
+    {
+      "en": "bread",
+      "tg": "нон",
+      "example": "I eat bread every day.",
+      "example_tg": "Ман ҳар рӯз нон мехӯрам."
+    },
+    {
+      "en": "water",
+      "tg": "об",
+      "example": "Can I have a glass of water?",
+      "example_tg": "Як стакан об диҳед, лутфан."
+    },
+    {
+      "en": "milk",
+      "tg": "шир",
+      "example": "The children drink milk.",
+      "example_tg": "Кӯдакон шир менӯшанд."
+    },
+    {
+      "en": "meat",
+      "tg": "гӯшт",
+      "example": "We do not eat meat on Fridays.",
+      "example_tg": "Мо рӯзҳои ҷумъа гӯшт намехӯрем."
+    },
+    {
+      "en": "rice",
+      "tg": "биринҷ",
+      "example": "I like rice with vegetables.",
+      "example_tg": "Ман биринҷро бо сабзавот дӯст медорам."
+    },
+    {
+      "en": "apple",
+      "tg": "себ",
+      "example": "This apple is sweet.",
+      "example_tg": "Ин себ ширин аст."
+    },
+    {
+      "en": "tea",
+      "tg": "чой",
+      "example": "Would you like some tea?",
+      "example_tg": "Чой мехоҳед?"
+    },
+    {
+      "en": "egg",
+      "tg": "тухм",
+      "example": "I have an egg for breakfast.",
+      "example_tg": "Ман барои наҳорӣ тухм мехӯрам."
+    },
+    {
+      "en": "soup",
+      "tg": "шӯрбо",
+      "example": "The soup is hot.",
+      "example_tg": "Шӯрбо гарм аст."
+    },
+    {
+      "en": "fruit",
+      "tg": "мева",
+      "example": "Fruit is good for you.",
+      "example_tg": "Мева барои шумо фоиданок аст."
+    }
+  ]
+}

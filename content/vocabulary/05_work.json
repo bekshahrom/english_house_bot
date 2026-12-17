@@ -1,0 +1,67 @@
+{
+  "title": "Кор",
+  "emoji": "💼",
+  "level": "A2",
+  "words": [
+    {
+      "en": "job",
+      "tg": "кор, ҷои кор",
+      "example": "I am looking for a new job.",
+      "example_tg": "Ман ҷои кори нав меҷӯям."
+    },
+    {
+      "en": "office",
+      "tg": "идора",
+      "example": "My office is on the third floor.",
+      "example_tg": "Идораи ман дар ошёнаи сеюм аст."
+    },
+    {
+      "en": "boss",
+      "tg": "роҳбар",
+      "example": "My boss is very kind.",
+      "example_tg": "Роҳбари ман хеле меҳрубон аст."
+    },
+    {
+      "en": "salary",
+      "tg": "маош",
+      "example": "The salary is good.",
+      "example_tg": "Маош хуб аст."
+    },
+    {
+      "en": "meeting",
+      "tg": "ҷаласа",
+      "example": "We have a meeting at ten.",
+      "example_tg": "Мо соати даҳ ҷаласа дорем."
+    },
+    {
+      "en": "colleague",
+      "tg": "ҳамкор",
+      "example": "My colleague helps me a lot.",
+      "example_tg": "Ҳамкорам ба ман бисёр кумак мекунад."
+    },
+    {
+      "en": "interview",
+      "tg": "мусоҳиба",
+      "example": "I have a job interview tomorrow.",
+      "example_tg": "Ман фардо мусоҳибаи корӣ дорам."
+    },
+    {
+      "en": "experience",
+      "tg": "таҷриба",
+      "example": "She has five years of experience.",
+      "example_tg": "Вай панҷ соли таҷриба дорад."
+    },
+    {
+      "en": "manager",
+      "tg": "мудир",
+      "example": "The manager is in a meeting.",
+      "example_tg": "Мудир дар ҷаласа аст."
+    },
+    {
+      "en": "skill",
+      "tg": "малака",
+      "example": "Communication is an important skill.",
+      "example_tg": "Муошират малакаи муҳим аст."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Оила",
+  "emoji": "👨‍👩‍👧",
+  "level": "A1",
+  "words": [
+    {
+      "en": "mother",
+      "tg": "модар",
+      "example": "My mother is a teacher.",
+      "example_tg": "Модарам муаллима аст."
+    },
+    {
+      "en": "father",
+      "tg": "падар",
+      "example": "My father works in a bank.",
+      "example_tg": "Падарам дар бонк кор мекунад."
+    },
+    {
+      "en": "brother",
+      "tg": "бародар",
+      "example": "I have one brother.",
+      "example_tg": "Ман як бародар дорам."
+    },
+    {
+      "en": "sister",
+      "tg": "хоҳар",
+      "example": "My sister likes music.",
+      "example_tg": "Хоҳарам мусиқиро дӯст медорад."
+    },
+    {
+      "en": "son",
+      "tg": "писар",
+      "example": "Their son is five years old.",
+      "example_tg": "Писарашон панҷсола аст."
+    },
+    {
+      "en": "daughter",
+      "tg": "духтар",
+      "example": "Her daughter goes to school.",
+      "example_tg": "Духтараш ба мактаб меравад."
+    },
+    {
+      "en": "grandmother",
+      "tg": "бибӣ",
+      "example": "My grandmother cooks very well.",
+      "example_tg": "Бибиям хеле хуб мепазад."
+    },
+    {
+      "en": "grandfather",
+      "tg": "бобо",
+      "example": "My grandfather tells good stories.",
+      "example_tg": "Бобоям ҳикояҳои хуб мегӯяд."
+    },
+    {
+      "en": "husband",
+      "tg": "шавҳар",
+      "example": "Her husband is a doctor.",
+      "example_tg": "Шавҳараш табиб аст."
+    },
+    {
+      "en": "wife",
+      "tg": "зан, ҳамсар",
+      "example": "His wife is a teacher.",
+      "example_tg": "Ҳамсараш муаллима аст."
+    }
+  ]
+}

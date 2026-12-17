@@ -1,0 +1,200 @@
+[
+  {
+    "level": "A1",
+    "q": "She ___ a teacher.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "A1",
+    "q": "I ___ from Tajikistan.",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "answer": 2
+  },
+  {
+    "level": "A1",
+    "q": "There are three ___ on the table.",
+    "options": [
+      "book",
+      "books",
+      "bookes",
+      "a book"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "A2",
+    "q": "He ___ coffee every morning.",
+    "options": [
+      "drink",
+      "drinks",
+      "is drink",
+      "drinking"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "A2",
+    "q": "Yesterday I ___ to the market.",
+    "options": [
+      "go",
+      "goed",
+      "went",
+      "gone"
+    ],
+    "answer": 2
+  },
+  {
+    "level": "A2",
+    "q": "There isn't ___ milk in the fridge.",
+    "options": [
+      "some",
+      "any",
+      "a",
+      "many"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "B1",
+    "q": "I ___ in Dushanbe since 2015.",
+    "options": [
+      "live",
+      "lived",
+      "have lived",
+      "am living"
+    ],
+    "answer": 2
+  },
+  {
+    "level": "B1",
+    "q": "If it rains tomorrow, we ___ at home.",
+    "options": [
+      "stay",
+      "will stay",
+      "would stay",
+      "stayed"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "B1",
+    "q": "This book ___ by a famous author in 1990.",
+    "options": [
+      "wrote",
+      "was written",
+      "is written",
+      "has written"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "B2",
+    "q": "If I ___ more money, I would buy a bigger house.",
+    "options": [
+      "have",
+      "had",
+      "would have",
+      "have had"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "B2",
+    "q": "She asked me where ___.",
+    "options": [
+      "I was going",
+      "was I going",
+      "I am going to",
+      "did I go"
+    ],
+    "answer": 0
+  },
+  {
+    "level": "B2",
+    "q": "By the time we arrived, the film ___.",
+    "options": [
+      "already started",
+      "has already started",
+      "had already started",
+      "already starts"
+    ],
+    "answer": 2
+  },
+  {
+    "level": "C1",
+    "q": "Hardly ___ the house when it started to rain.",
+    "options": [
+      "I had left",
+      "had I left",
+      "I left",
+      "did I leave"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "C1",
+    "q": "He insisted ___ paying for the dinner.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "C1",
+    "q": "I wish I ___ harder when I was at school.",
+    "options": [
+      "studied",
+      "would study",
+      "had studied",
+      "have studied"
+    ],
+    "answer": 2
+  },
+  {
+    "level": "C2",
+    "q": "Her argument did not ___ much weight with the committee.",
+    "options": [
+      "carry",
+      "do",
+      "pull",
+      "drive"
+    ],
+    "answer": 0
+  },
+  {
+    "level": "C2",
+    "q": "Not only ___ late, but he also forgot the documents.",
+    "options": [
+      "he was",
+      "was he",
+      "he is",
+      "is he"
+    ],
+    "answer": 1
+  },
+  {
+    "level": "C2",
+    "q": "The report is far from perfect; ___, it is a good start.",
+    "options": [
+      "nonetheless",
+      "therefore",
+      "moreover",
+      "whereas"
+    ],
+    "answer": 0
+  }
+]

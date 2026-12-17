@@ -1,0 +1,75 @@
+{
+  "title": "2. Феъли to be: am / is / are",
+  "emoji": "🧩",
+  "body": "Дар англисӣ ҷумла бе феъл намешавад. Барои «ҳастам / ҳастӣ / аст» феъли <b>to be</b> лозим аст:\n\n• I → <b>am</b>\n• he / she / it → <b>is</b>\n• you / we / they → <b>are</b>",
+  "tricks": [
+    "Ҳамеша <b>I</b> танҳо бо <b>am</b> меояд: I am.",
+    "Дар гуфтор шакли кӯтоҳ истифода мешавад: I'm, he's, she's, we're, they're.",
+    "Барои инкор ба охири феъл <b>not</b> илова кунед: I am not, he is not (isn't), they are not (aren't)."
+  ],
+  "examples": [
+    {
+      "en": "I am a student.",
+      "tg": "Ман донишҷӯ ҳастам."
+    },
+    {
+      "en": "She is a doctor.",
+      "tg": "Вай табиб аст."
+    },
+    {
+      "en": "We are friends.",
+      "tg": "Мо дӯст ҳастем."
+    },
+    {
+      "en": "They are not at home.",
+      "tg": "Онҳо дар хона нестанд."
+    },
+    {
+      "en": "Are you tired?",
+      "tg": "Шумо хаста шудед?"
+    }
+  ],
+  "audio_text": "I am a student. She is a doctor. We are friends.",
+  "quiz": [
+    {
+      "q": "He ___ a student.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "We ___ friends.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "q": "Make it negative: She is happy.",
+      "options": [
+        "She not is happy.",
+        "She is not happy.",
+        "She no is happy."
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "I ___ 20 years old.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 2,
+      "explain": ""
+    }
+  ]
+}

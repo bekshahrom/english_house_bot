@@ -1,0 +1,62 @@
+{
+  "title": "Phrasal verbs бо LOOK",
+  "emoji": "💬",
+  "body": "Як феъл бо пешояндҳои гуногун — маънои гуногун.",
+  "tricks": [
+    "Ҷуфтҳоро муқоиса кунед: <b>look for</b> (ҷустан) ≠ <b>look after</b> (нигоҳубин кардан)."
+  ],
+  "examples": [
+    {
+      "en": "look for",
+      "tg": "ҷустуҷӯ кардан"
+    },
+    {
+      "en": "look after",
+      "tg": "нигоҳубин кардан"
+    },
+    {
+      "en": "look up",
+      "tg": "дар луғат ёфтан"
+    },
+    {
+      "en": "look forward to",
+      "tg": "мунтазир шудан"
+    },
+    {
+      "en": "look out",
+      "tg": "эҳтиёт шудан"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "I'm ___ my keys. Have you seen them?",
+      "options": [
+        "looking for",
+        "looking after",
+        "looking up"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "She looks ___ her little brother.",
+      "options": [
+        "after",
+        "for",
+        "out"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "I'm looking forward ___ seeing you.",
+      "options": [
+        "to",
+        "for",
+        "at"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
+  ]
+}

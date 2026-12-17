@@ -1,0 +1,39 @@
+{
+  "title": "At the café",
+  "emoji": "👂",
+  "hide_text": true,
+  "body": "<b>Waiter:</b> Good afternoon. What would you like?\n<b>Anna:</b> I'd like a cup of tea and a sandwich, please.\n<b>Waiter:</b> Anything else?\n<b>Anna:</b> No, that's all. How much is it?\n<b>Waiter:</b> That's six dollars.",
+  "audio_text": "Good afternoon. What would you like? I'd like a cup of tea and a sandwich, please. Anything else? No, that's all. How much is it? That's six dollars.",
+  "quiz": [
+    {
+      "q": "What does Anna order?",
+      "options": [
+        "Coffee and a cake",
+        "Tea and a sandwich",
+        "Juice and soup"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "How much does she pay?",
+      "options": [
+        "Four dollars",
+        "Six dollars",
+        "Sixteen dollars"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "Where are they?",
+      "options": [
+        "At a café",
+        "At school",
+        "At the airport"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
+  ]
+}

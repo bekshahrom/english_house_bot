@@ -1,0 +1,60 @@
+{
+  "title": "My family (A1)",
+  "emoji": "📰",
+  "body": "<b>My family</b>\n\nHello! My name is Farid. I am 15 years old. I live in Dushanbe with my family. My father is a doctor and my mother is a teacher. I have one brother and one sister. My brother is 20. He is a student. My sister is 10. She likes to draw. We are a happy family.",
+  "examples_title": "📝 <b>Калимаҳои нав:</b>",
+  "examples": [
+    {
+      "en": "doctor",
+      "tg": "табиб"
+    },
+    {
+      "en": "teacher",
+      "tg": "муаллим"
+    },
+    {
+      "en": "student",
+      "tg": "донишҷӯ"
+    },
+    {
+      "en": "to draw",
+      "tg": "расм кашидан"
+    },
+    {
+      "en": "happy",
+      "tg": "хушбахт"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How old is Farid?",
+      "options": [
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "What is Farid's mother?",
+      "options": [
+        "a doctor",
+        "a student",
+        "a teacher"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "q": "Who has one brother and one sister?",
+      "options": [
+        "Farid",
+        "Farid's father",
+        "Farid's sister"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
+  ]
+}

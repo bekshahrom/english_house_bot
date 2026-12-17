@@ -1,0 +1,67 @@
+{
+  "title": "Салом ва шиносоӣ",
+  "emoji": "👋",
+  "level": "A1",
+  "words": [
+    {
+      "en": "hello",
+      "tg": "салом",
+      "example": "Hello, my name is Ali.",
+      "example_tg": "Салом, номи ман Алӣ аст."
+    },
+    {
+      "en": "goodbye",
+      "tg": "хайр",
+      "example": "Goodbye, see you tomorrow.",
+      "example_tg": "Хайр, фардо мебинамат."
+    },
+    {
+      "en": "please",
+      "tg": "лутфан",
+      "example": "Sit down, please.",
+      "example_tg": "Лутфан, биншинед."
+    },
+    {
+      "en": "thank you",
+      "tg": "ташаккур",
+      "example": "Thank you for your help.",
+      "example_tg": "Барои кӯмакатон ташаккур."
+    },
+    {
+      "en": "sorry",
+      "tg": "бубахшед",
+      "example": "Sorry, I am late.",
+      "example_tg": "Бубахшед, ман дер кардам."
+    },
+    {
+      "en": "yes",
+      "tg": "ҳа",
+      "example": "Yes, I understand.",
+      "example_tg": "Ҳа, ман мефаҳмам."
+    },
+    {
+      "en": "no",
+      "tg": "не",
+      "example": "No, thank you.",
+      "example_tg": "Не, ташаккур."
+    },
+    {
+      "en": "name",
+      "tg": "ном",
+      "example": "What is your name?",
+      "example_tg": "Номи шумо чист?"
+    },
+    {
+      "en": "nice to meet you",
+      "tg": "аз шиносоӣ бо шумо шодам",
+      "example": "Nice to meet you!",
+      "example_tg": "Аз шиносоӣ бо шумо шодам!"
+    },
+    {
+      "en": "how are you",
+      "tg": "шумо чӣ хел ҳастед",
+      "example": "Hi! How are you?",
+      "example_tg": "Салом! Шумо чӣ хел ҳастед?"
+    }
+  ]
+}

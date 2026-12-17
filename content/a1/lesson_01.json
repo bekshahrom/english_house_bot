@@ -1,0 +1,72 @@
+{
+  "title": "1. Салом ва шиносоӣ",
+  "emoji": "👋",
+  "body": "Барои салом додан ва худро муаррифӣ кардан ин ҷумлаҳо кифоя аст.",
+  "tricks": [
+    "Ҳамеша аз <b>Hello / Hi</b> оғоз кунед — ин дар ҳама ҳолат дуруст аст.",
+    "Ба «шумо чӣ хел ҳастед?» ҷавоби кӯтоҳ: <b>I'm fine, thank you. And you?</b>",
+    "<b>My name is…</b> ва <b>I'm…</b> ҳарду дуруст; дуюмаш кӯтоҳтар ва табиитар аст."
+  ],
+  "examples": [
+    {
+      "en": "Hello! My name is Ali.",
+      "tg": "Салом! Номи ман Алӣ аст."
+    },
+    {
+      "en": "Nice to meet you.",
+      "tg": "Аз шиносоӣ шодам."
+    },
+    {
+      "en": "How are you?",
+      "tg": "Шумо чӣ хел ҳастед?"
+    },
+    {
+      "en": "I'm fine, thank you.",
+      "tg": "Ман хубам, ташаккур."
+    },
+    {
+      "en": "Where are you from?",
+      "tg": "Шумо аз куҷо ҳастед?"
+    },
+    {
+      "en": "I'm from Tajikistan.",
+      "tg": "Ман аз Тоҷикистон ҳастам."
+    }
+  ],
+  "audio_text": "Hello! My name is Ali. Nice to meet you. I'm from Tajikistan.",
+  "quiz": [
+    {
+      "q": "How do you say «Аз шиносоӣ шодам» in English?",
+      "options": [
+        "Nice to meet you",
+        "Good night",
+        "See you",
+        "Thank you"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "A: How are you?  B: ___",
+      "options": [
+        "I'm fine, thank you.",
+        "My name is Ali.",
+        "I'm from Dushanbe.",
+        "Nice to meet you."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "Choose the correct sentence:",
+      "options": [
+        "I from Tajikistan.",
+        "I'm from Tajikistan.",
+        "I'm at Tajikistan from.",
+        "Me from Tajikistan."
+      ],
+      "answer": 1,
+      "explain": "Ҷумла бе феъл намешавад: I'm = I am."
+    }
+  ]
+}

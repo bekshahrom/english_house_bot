@@ -1,0 +1,68 @@
+{
+  "title": "✈️ Дар фурудгоҳ",
+  "emoji": "✈️",
+  "body": "Ҷумлаҳои муфид барои фурудгоҳ:",
+  "tricks": [
+    "<b>I'd like…</b> («мехоҳам») аз <b>I want…</b> боадабонатар аст.",
+    "Калимаҳои асосӣ: <b>boarding pass</b> (талони савор шудан), <b>gate</b> (дарвоза), <b>delay</b> (таъхир)."
+  ],
+  "examples": [
+    {
+      "en": "Where is the check-in desk?",
+      "tg": "Мизи сабти ном куҷост?"
+    },
+    {
+      "en": "I'd like a window seat, please.",
+      "tg": "Ман ҷои назди тиреза мехоҳам."
+    },
+    {
+      "en": "Here is my passport and ticket.",
+      "tg": "Инак шиноснома ва билети ман."
+    },
+    {
+      "en": "Which gate is it?",
+      "tg": "Ин кадом дарвоза аст?"
+    },
+    {
+      "en": "Is my flight delayed?",
+      "tg": "Оё парвози ман ба таъхир афтодааст?"
+    },
+    {
+      "en": "Where can I get my luggage?",
+      "tg": "Бағоҷамро аз куҷо мегирам?"
+    }
+  ],
+  "audio_text": "Where is the check-in desk? I'd like a window seat, please. Which gate is it?",
+  "quiz": [
+    {
+      "q": "Polite way to ask for a window seat:",
+      "options": [
+        "I want window.",
+        "I'd like a window seat, please.",
+        "Give window seat."
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "«Boarding pass» is:",
+      "options": [
+        "A card to get on the plane",
+        "A suitcase",
+        "A hotel key"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "Where do you collect your suitcase?",
+      "options": [
+        "Baggage claim",
+        "Gate",
+        "Check-in"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "1. Present Perfect — таҷриба ва натиҷа",
+  "emoji": "⏳",
+  "body": "<b>Present Perfect</b> = <b>have / has</b> + шакли сеюми феъл (V3).\n\nИстифода:\n• таҷриба: <b>I have visited</b> Moscow.\n• натиҷаи ҳозира: <b>I have lost</b> my keys.\n• давомнокӣ бо for / since.",
+  "tricks": [
+    "<b>for</b> + муддат (for 3 years); <b>since</b> + нуқтаи оғоз (since 2015).",
+    "Бо вақти мушаххаси гузашта (yesterday, in 2010, last week) <b>ҳеҷ гоҳ</b> истифода намешавад — он ҷо Past Simple лозим аст.",
+    "Калимаҳои нишона: ever, never, already, yet, just, recently."
+  ],
+  "examples": [
+    {
+      "en": "I have seen this film three times.",
+      "tg": "Ман ин филмро се маротиба дидаам."
+    },
+    {
+      "en": "She has worked here since 2019.",
+      "tg": "Вай аз соли 2019 инҷо кор мекунад."
+    },
+    {
+      "en": "We have lived here for five years.",
+      "tg": "Мо панҷ сол боз инҷо зиндагӣ мекунем."
+    },
+    {
+      "en": "Have you ever been to Turkey?",
+      "tg": "Оё шумо ягон бор дар Туркия будаед?"
+    }
+  ],
+  "audio_text": "I have seen this film three times. She has worked here since 2019.",
+  "quiz": [
+    {
+      "q": "I ___ this film three times.",
+      "options": [
+        "have seen",
+        "saw",
+        "am seeing"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "She has worked here ___ 2019.",
+      "options": [
+        "for",
+        "since",
+        "from"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "We have lived here ___ five years.",
+      "options": [
+        "for",
+        "since",
+        "at"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "I have seen him yesterday.",
+        "I saw him yesterday.",
+        "I have saw him yesterday."
+      ],
+      "answer": 1,
+      "explain": "Бо «yesterday» Past Simple истифода мешавад."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "💼 Мусоҳибаи корӣ",
+  "emoji": "💼",
+  "body": "Ҷумлаҳои асосӣ барои мусоҳибаи корӣ:",
+  "tricks": [
+    "Ҷавобро бо формулаи <b>ҳозир → пештар → оянда</b> тартиб диҳед.",
+    "Ҳамеша <b>experience in…</b> гӯед, на «experience on…».",
+    "Дар охир бипурсед: <b>What are the next steps?</b>"
+  ],
+  "examples": [
+    {
+      "en": "Tell me about yourself.",
+      "tg": "Дар бораи худ нақл кунед."
+    },
+    {
+      "en": "What are your strengths?",
+      "tg": "Тарафҳои қавии шумо чистанд?"
+    },
+    {
+      "en": "Why do you want this job?",
+      "tg": "Чаро ин корро мехоҳед?"
+    },
+    {
+      "en": "I have three years of experience in sales.",
+      "tg": "Ман се сол таҷрибаи кор дар фурӯш дорам."
+    },
+    {
+      "en": "I'm a quick learner and a team player.",
+      "tg": "Ман зуд ёд мегирам ва дар даста хуб кор мекунам."
+    },
+    {
+      "en": "When can you start?",
+      "tg": "Аз кай оғоз карда метавонед?"
+    }
+  ],
+  "audio_text": "Tell me about yourself. I have three years of experience in sales. I'm a quick learner and a team player.",
+  "quiz": [
+    {
+      "q": "Best answer to «Tell me about yourself»:",
+      "options": [
+        "I am 25. I studied economics and I have two years of experience in sales.",
+        "I don't know.",
+        "Yes, I am."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "q": "«I'm a team player» means:",
+      "options": [
+        "I play sports",
+        "I work well with others",
+        "I am the team boss"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "q": "Choose the correct sentence:",
+      "options": [
+        "I have experience in marketing.",
+        "I have experience on marketing.",
+        "I has experience in marketing."
+      ],
+      "answer": 0,
+      "explain": ""
+    }
+  ]
+}
